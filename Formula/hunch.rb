@@ -1,8 +1,8 @@
 class Hunch < Formula
   desc "Save ideas from the terminal, as issues in a GitHub repo you choose"
   homepage "https://github.com/vmsh-mount/hunch"
-  url "https://github.com/vmsh-mount/hunch/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "a8832a1d729b3eaec86ed328c40bd4ec5a3a3d665a17e4d27d1ea9740f3e8753"
+  url "https://github.com/vmsh-mount/hunch/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "e31cd7ca7352a19a345ba9efb6a91425ca14d171725e5cdc6e7cf8f2d3b69064"
   license "MIT"
 
   uses_from_macos "curl"
